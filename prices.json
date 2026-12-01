@@ -1,0 +1,231 @@
+{
+  "updated": "2026-12-01",
+  "currency": "THB",
+  "note": "Единый прайс MAX RODIN. Сайт и бот читают цены только отсюда. Индекс 0 = тур 1 день, 1 = тур 2 дня.",
+  "packages": [
+    {
+      "id": "pers",
+      "phone": [
+        8000,
+        14500
+      ],
+      "camera": [
+        13000,
+        23500
+      ],
+      "includes_edits": true,
+      "is_video": false,
+      "ru": {
+        "name": "Личный фотограф",
+        "includes": "Весь тур я только с вами · все исходники + 50 обработанных фото",
+        "tag": "Максимум внимания",
+        "for": "Для пар и тех, кто хочет максимум красивых кадров и полный отдых"
+      },
+      "en": {
+        "name": "Personal photographer",
+        "includes": "The whole tour I am only with you · all originals + 50 edited photos",
+        "tag": "Full attention",
+        "for": "For couples and anyone who wants the most photos and a fully relaxed day"
+      }
+    },
+    {
+      "id": "p2",
+      "phone": [
+        6000,
+        11000
+      ],
+      "camera": [
+        8000,
+        14500
+      ],
+      "includes_edits": true,
+      "is_video": false,
+      "ru": {
+        "name": "Премиум 2",
+        "includes": "30 обработанных фото + все исходники + видео до 30 сек",
+        "tag": "Популярный",
+        "for": "Фото для альбома и готовое видео для соцсетей"
+      },
+      "en": {
+        "name": "Premium 2",
+        "includes": "30 edited photos + all originals + video up to 30 s",
+        "tag": "Popular",
+        "for": "Photos for your album and a ready video for social media"
+      }
+    },
+    {
+      "id": "p1",
+      "phone": [
+        5000,
+        9000
+      ],
+      "camera": [
+        7000,
+        12500
+      ],
+      "includes_edits": true,
+      "is_video": false,
+      "ru": {
+        "name": "Премиум 1",
+        "includes": "30 обработанных фото + все исходники",
+        "tag": "",
+        "for": "Готовые красивые фото без лишних хлопот"
+      },
+      "en": {
+        "name": "Premium 1",
+        "includes": "30 edited photos + all originals",
+        "tag": "",
+        "for": "Beautiful finished photos with no extra effort"
+      }
+    },
+    {
+      "id": "all",
+      "phone": [
+        3000,
+        5500
+      ],
+      "camera": [
+        4500,
+        8000
+      ],
+      "includes_edits": false,
+      "is_video": false,
+      "ru": {
+        "name": "Все локации",
+        "includes": "Съёмка на всех остановках тура",
+        "tag": "",
+        "for": "Обработку и видео можно добавить после тура"
+      },
+      "en": {
+        "name": "All locations",
+        "includes": "Shooting at every stop of the tour",
+        "tag": "",
+        "for": "Editing and video can be added after the tour"
+      }
+    },
+    {
+      "id": "one",
+      "phone": [
+        2500,
+        4500
+      ],
+      "camera": [
+        3000,
+        5500
+      ],
+      "includes_edits": false,
+      "is_video": false,
+      "ru": {
+        "name": "Одна локация / две за 2 дня",
+        "includes": "Съёмка на одной остановке (в двухдневном туре — на двух)",
+        "tag": "",
+        "for": "Если нужна съёмка в самом красивом месте тура"
+      },
+      "en": {
+        "name": "One location / two on 2 days",
+        "includes": "Shooting at one stop (two stops on a 2-day tour)",
+        "tag": "",
+        "for": "For a shoot at the most beautiful spot of the tour"
+      }
+    },
+    {
+      "id": "vid",
+      "phone": [
+        9000,
+        16000
+      ],
+      "camera": [
+        9000,
+        16000
+      ],
+      "includes_edits": false,
+      "is_video": true,
+      "ru": {
+        "name": "Видео-история дня",
+        "includes": "Фильм 2,5–3 минуты о вашем дне + все снятые фото",
+        "tag": "Новое",
+        "for": "Эмоции, смех, движение моря: тур можно пережить ещё раз"
+      },
+      "en": {
+        "name": "Story video of your day",
+        "includes": "A 2.5–3 min film of your day + all photos taken",
+        "tag": "New",
+        "for": "Emotions, laughter, the sea in motion: relive the tour again"
+      }
+    }
+  ],
+  "addons": [
+    {
+      "id": "v30",
+      "price": [
+        4000,
+        7000
+      ],
+      "only_without_edits": false,
+      "ru": "Видео до 30 сек",
+      "en": "Video up to 30 s"
+    },
+    {
+      "id": "v60",
+      "price": [
+        5500,
+        10000
+      ],
+      "only_without_edits": false,
+      "ru": "Видео до 1 мин",
+      "en": "Video up to 1 min"
+    },
+    {
+      "id": "vst",
+      "price": [
+        9000,
+        16000
+      ],
+      "only_without_edits": false,
+      "ru": "Видео-история 2,5–3 мин",
+      "en": "Travel story video 2.5–3 min"
+    },
+    {
+      "id": "uw",
+      "price": [
+        1500,
+        3000
+      ],
+      "only_without_edits": false,
+      "ru": "Подводные кадры в видео",
+      "en": "Underwater shots in the video"
+    },
+    {
+      "id": "e40",
+      "price": [
+        2000,
+        2000
+      ],
+      "only_without_edits": true,
+      "ru": "40 обработанных фото (вместо 4 200)",
+      "en": "40 edited photos (instead of 4,200)"
+    }
+  ],
+  "editing": {
+    "first_10": 600,
+    "each_next_10": 1200,
+    "offer": {
+      "photos": 40,
+      "price": 2000,
+      "list_price": 4200,
+      "valid_hours": 24
+    }
+  },
+  "payment": {
+    "ru": "Оплата до тура: наличными или переводом по QR. Обработку, видео и другие услуги можно докупить после тура.",
+    "en": "Pay before the tour: cash or bank transfer by QR. Editing, video and other services can be added after the tour."
+  },
+  "delivery": {
+    "ru": "Все фото ссылкой вечером в день тура, обработанные через 1–2 дня.",
+    "en": "All photos by link the same evening, edited ones in 1–2 days."
+  },
+  "contacts": {
+    "whatsapp": "+66961234185",
+    "telegram": "@Max_Rodin"
+  }
+}
