@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-09",
   "currency": "THB",
   "note": "Единый прайс MAX RODIN. Сайт и бот читают цены только отсюда. Индекс 0 = тур 1 день, 1 = тур 2 дня.",
   "packages": [
     {
       "id": "pers",
       "phone": [
-        8000,
-        14500
+        6500,
+        9000
       ],
       "camera": [
-        13000,
-        23500
+        10500,
+        15500
       ],
       "includes_edits": true,
       "is_video": false,
@@ -31,12 +31,12 @@
     {
       "id": "p2",
       "phone": [
-        6000,
-        11000
+        5000,
+        7000
       ],
       "camera": [
-        8000,
-        14500
+        6500,
+        9500
       ],
       "includes_edits": true,
       "is_video": false,
@@ -56,12 +56,12 @@
     {
       "id": "p1",
       "phone": [
-        5000,
-        9000
+        4000,
+        6000
       ],
       "camera": [
-        7000,
-        12500
+        5500,
+        8000
       ],
       "includes_edits": true,
       "is_video": false,
@@ -81,12 +81,12 @@
     {
       "id": "all",
       "phone": [
-        3000,
-        5500
+        2500,
+        4000
       ],
       "camera": [
-        4500,
-        8000
+        3500,
+        5500
       ],
       "includes_edits": false,
       "is_video": false,
@@ -106,12 +106,12 @@
     {
       "id": "one",
       "phone": [
-        2500,
-        4500
+        2000,
+        3000
       ],
       "camera": [
-        3000,
-        5500
+        2500,
+        3500
       ],
       "includes_edits": false,
       "is_video": false,
@@ -131,12 +131,12 @@
     {
       "id": "vid",
       "phone": [
-        9000,
-        16000
+        7500,
+        9500
       ],
       "camera": [
-        9000,
-        16000
+        7500,
+        9500
       ],
       "includes_edits": false,
       "is_video": true,
@@ -158,8 +158,8 @@
     {
       "id": "v30",
       "price": [
-        4000,
-        7000
+        3000,
+        4000
       ],
       "only_without_edits": false,
       "ru": "Видео до 30 сек",
@@ -168,8 +168,8 @@
     {
       "id": "v60",
       "price": [
-        5500,
-        10000
+        4500,
+        6000
       ],
       "only_without_edits": false,
       "ru": "Видео до 1 мин",
@@ -178,8 +178,8 @@
     {
       "id": "vst",
       "price": [
-        9000,
-        16000
+        7500,
+        9500
       ],
       "only_without_edits": false,
       "ru": "Видео-история 2,5–3 мин",
@@ -188,8 +188,8 @@
     {
       "id": "uw",
       "price": [
-        1500,
-        3000
+        1000,
+        1500
       ],
       "only_without_edits": false,
       "ru": "Подводные кадры в видео",
@@ -198,21 +198,21 @@
     {
       "id": "e40",
       "price": [
-        2000,
-        2000
+        1500,
+        1500
       ],
       "only_without_edits": true,
-      "ru": "40 обработанных фото (вместо 4 200)",
-      "en": "40 edited photos (instead of 4,200)"
+      "ru": "40 обработанных фото (вместо 3 500)",
+      "en": "40 edited photos (instead of 3,500)"
     }
   ],
   "editing": {
-    "first_10": 600,
-    "each_next_10": 1200,
+    "first_10": 500,
+    "each_next_10": 1000,
     "offer": {
       "photos": 40,
-      "price": 2000,
-      "list_price": 4200,
+      "price": 1500,
+      "list_price": 3500,
       "valid_hours": 24
     }
   },
